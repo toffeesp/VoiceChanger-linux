@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Voice Changer
+GenericName=Feminine voice lab
+Comment=Preview a feminine voice: pitch, resonance, breath and intonation
+Exec=voice-changer %f
+TryExec=voice-changer
+Icon=voice-changer
+Terminal=false
+Categories=AudioVideo;Audio;Utility;
+Keywords=voice;pitch;transgender;feminine;audio;vocal;
+MimeType=audio/wav;audio/x-wav;audio/mpeg;audio/flac;audio/ogg;audio/aiff;
+StartupWMClass=voice-changer

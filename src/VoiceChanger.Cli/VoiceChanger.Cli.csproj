@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>VoiceChanger.Cli</RootNamespace>
+    <AssemblyName>vcvoice</AssemblyName>
+    <Description>Offline renderer and terminal live monitor for the Voice Changer effect chain.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VoiceChanger.Core\VoiceChanger.Core.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="VoiceChanger.Linux.App"
+             RequestedThemeVariant="Dark">
+
+  <Application.Resources>
+    <!-- Fluent derives its accent brushes from these. -->
+    <Color x:Key="SystemAccentColor">#7C6CFF</Color>
+    <Color x:Key="SystemAccentColorLight1">#8D7FFF</Color>
+    <Color x:Key="SystemAccentColorDark1">#6B5BEE</Color>
+    <SolidColorBrush x:Key="SystemControlHighlightAccentBrush" Color="#7C6CFF" />
+    <SolidColorBrush x:Key="SystemControlForegroundAccentBrush" Color="#7C6CFF" />
+    <SolidColorBrush x:Key="SystemControlBackgroundAccentBrush" Color="#7C6CFF" />
+  </Application.Resources>
+
+  <Application.Styles>
+    <FluentTheme />
+  </Application.Styles>
+
+</Application>
